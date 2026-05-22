@@ -1,318 +1,320 @@
 var imageListByGroup = [
   {
     "condition": "jp_jp",
-    "filepath": "jpdog_jpyard.jpg",
+    "filepath": "jpdog_jpcity.jpg",
     "focal": "jpdog",
-    "background": "jpyard",
-    "description": "A tan Shiba Inu dog wearing a red harness stands on a stone walkway in a quiet Japanese temple courtyard. To the left is an old wooden building with sliding doors and a curved roof. Tall trees, trimmed shrubs, a stone lantern, and a stone water basin surround the path, creating a peaceful, shaded garden setting."
-  },
-  {
-    "condition": "jp_jp",
-    "filepath": "jpfountain_jpyard.jpg",
-    "focal": "jpfountain",
-    "background": "jpyard",
-    "description": "A quiet Japanese temple or shrine courtyard. On the left is an old wooden building with sliding doors, raised porch, and a wide sloping roof. A stone walkway leads toward it through a gravel and leaf-covered yard. On the right stands a mossy stone lantern beneath tall trees and green foliage, giving the scene a calm, historic garden feel."
-  },
-  {
-    "condition": "jp_jp",
-    "filepath": "jpman_jpcountryside.jpg",
-    "focal": "jpman",
-    "background": "jpcountryside",
-    "description": "A man stands on a narrow paved lane between traditional Japanese-style wooden buildings with dark tiled roofs. Behind him, the lane leads through green fields to a small red shrine gate in front of tall evergreen trees. The scene is outdoors in daylight, quiet and rural."
-  },
-  {
-    "condition": "jp_jp",
-    "filepath": "jpman_jpyard.jpg",
-    "focal": "jpman",
-    "background": "jpyard",
-    "description": "A man stands on a stone path in a quiet Japanese temple garden. Behind him is a traditional wooden building with sliding doors and a curved, tiled roof. Trees with green and yellow leaves surround the area, and the ground is covered with gravel and fallen leaves. The scene feels calm and historic."
-  },
-  {
-    "condition": "jp_jp",
-    "filepath": "jpwoman_jpcity.jpg",
-    "focal": "jpwoman",
     "background": "jpcity",
-    "description": "A young woman stands in a narrow stone-paved alley lined with traditional wooden buildings, likely in Japan. Warm round lanterns glow along the right side, casting soft light on the wooden slatted walls. She wears a gray cardigan, white shirt, dark pants, and sneakers, facing the camera. A vending machine is visible in the distance at the end of the quiet alley."
+    "description": "In a Japanese-style narrow alley at dusk, a Shiba Inu wearing a red harness is standing. On both sides, wooden buildings and warm lantern lights are lined up, and in the back, a bright vending machine can be seen. The stone-paved road is a little wet, and it is a calm atmosphere."
+  },
+  {
+    "condition": "jp_jp",
+    "filepath": "jpdog_jpcountryside.jpg",
+    "focal": "jpdog",
+    "background": "jpcountryside",
+    "description": "It is a landscape of a rural village in Japan. On the right side of a narrow paved road, old wooden houses with tile roofs are lined up, and on the left side there are rice fields filled with water. In the front of the road, a Shiba Inu wearing a red harness is standing. In the back, a red torii gate and tall cedar trees can be seen, and farther behind it is surrounded by green mountains. It is somewhat cloudy, but has a quiet and peaceful atmosphere."
+  },
+  {
+    "condition": "jp_jp",
+    "filepath": "jpfountain_jpcity.jpg",
+    "focal": "jpfountain",
+    "background": "jpcity",
+    "description": "It is a narrow alley of a traditional Japanese townscape. On both sides, dark wooden buildings are lined up, and round lanterns are warmly shining. On the left hand, there is a stone lantern, and in the back, a modern blue vending machine can be seen. The stone-paved road continues straight toward the back, and it is a quiet and historical atmosphere."
+  },
+  {
+    "condition": "jp_jp",
+    "filepath": "jpfountain_jpcountryside.jpg",
+    "focal": "jpfountain",
+    "background": "jpcountryside",
+    "description": "It is a landscape of a rural Japanese village. On both sides of the gravel road, traditional houses with tiled roofs and wooden construction are lined up. In the right foreground, there is a small stone lantern, and in the back, green rice fields and a building like a red torii gate can be seen. Overall, it is quiet and has the atmosphere of an old-fashioned Japanese village."
+  },
+  {
+    "condition": "jp_jp",
+    "filepath": "jpwoman_jpcountryside.jpg",
+    "focal": "jpwoman",
+    "background": "jpcountryside",
+    "description": "It is a place like a rural Japanese settlement. A young woman is standing on the central path, wearing a beige cardigan, a white blouse, and dark navy pants, and carrying a small bag. On the left and right, there are old wooden houses, and tiled roofs and steep thatched-style roofs can be seen. Around them, green rice fields spread out, and in the back there are a cedar forest and a red torii gate, making it a quiet landscape under a cloudy sky."
+  },
+  {
+    "condition": "jp_nt",
+    "filepath": "jpdog_ntforest.jpg",
+    "focal": "jpdog",
+    "background": "ntforest",
+    "description": "In the center of a forest path, a brown and white Shiba Inu is standing. The dog is wearing a red harness and is looking toward the right. Around it, there are tall trees, dark green evergreen trees, moss-covered rocks and ferns, and sunlight filtering through the trees softly illuminates the path. It has the atmosphere of a quiet hiking course."
   },
   {
     "condition": "jp_nt",
     "filepath": "jpdog_ntpond.jpg",
     "focal": "jpdog",
     "background": "ntpond",
-    "description": "A tan Shiba Inu wearing a red harness stands beside a calm lake in a green park. A paved walking path curves through trees and trimmed bushes on the left, while the water on the right reflects the surrounding foliage. The scene is quiet, leafy, and overcast."
+    "description": "It is a quiet lakeside in a park surrounded by trees. There is a walking path curving to the left, and on the right side there is a calm lake. In the foreground, a Shiba Inu wearing a red harness is standing and looking toward the lake. Overall, there is a lot of greenery, and it is a calm atmosphere."
   },
   {
     "condition": "jp_nt",
-    "filepath": "jpfountain_ntpond.jpg",
+    "filepath": "jpfountain_ntapt.jpg",
     "focal": "jpfountain",
-    "background": "ntpond",
-    "description": "A peaceful green park scene with a curving dirt path on the left and a calm pond on the right. Tall leafy trees form a canopy overhead, and their reflections shimmer on the water. In the foreground near the pond is a small traditional stone lantern on a mossy square base. The setting feels quiet, shaded, and serene, like a Japanese garden or nature preserve."
+    "background": "ntapt",
+    "description": "In a courtyard with green grass, a Japanese-style lantern made of stone is placed. Around it, large trees are lined up, and behind them stands a mid- to high-rise apartment building with bricks and glass windows. It is a sunny day, and it looks like a shared space in a quiet residential neighborhood."
   },
   {
     "condition": "jp_nt",
-    "filepath": "jpman_ntforest.jpg",
+    "filepath": "jpman_ntpond.jpg",
     "focal": "jpman",
-    "background": "ntforest",
-    "description": "A man stands on a dirt hiking trail in a quiet forest. He is facing the camera with a neutral expression, wearing a dark gray jacket, beige shirt, green pants, and black shoes. Tall trees surround the path, with moss, leaves, and low greenery covering the forest floor. The trail continues behind him into the woods."
+    "background": "ntpond",
+    "description": "By the side of a pond in a park, an adult man is standing on a path. On the left side, there is a quiet pond, and trees are reflected on the surface of the water. Around the area, there are many large trees, and the branches spread out as if covering overhead. The man is wearing a navy blue hoodie, a gray shirt, khaki-colored pants, and brown shoes, and is facing toward the camera. Overall, it is a calm natural landscape."
   },
   {
     "condition": "jp_nt",
     "filepath": "jpwoman_ntapt.jpg",
     "focal": "jpwoman",
     "background": "ntapt",
-    "description": "A woman stands on a large grassy lawn dotted with small white flowers. She is wearing a light zip-up hoodie, dark jeans, and gray sneakers, with one hand in her pocket. Behind her are tall leafy trees, a black metal fence, a curved paved path, and several multi-story apartment buildings under a cloudy sky."
-  },
-  {
-    "condition": "jp_nt",
-    "filepath": "jpwoman_ntforest.jpg",
-    "focal": "jpwoman",
-    "background": "ntforest",
-    "description": "A woman stands on a dirt hiking trail in a dense forest. Tall trees surround the path, with patches of green moss and undergrowth on the ground. She is wearing a light gray zip-up hoodie, olive green shirt, dark pants, and hiking shoes, with one hand in her pocket. The trail continues behind her into the woods."
+    "description": "In a wide grassy park, a woman is standing alone. She is wearing a light beige hoodie, dark jeans, and gray shoes, and has one hand in her pocket. Small white flowers are scattered across the grass. Behind her, large trees are lined up, and even farther behind, a mid-rise apartment-like building can be seen. The sky is cloudy."
   },
   {
     "condition": "jp_us",
-    "filepath": "jpdog_usneighborhood.jpg",
+    "filepath": "jpdog_uscity.jpg",
     "focal": "jpdog",
-    "background": "usneighborhood",
-    "description": "A tan Shiba Inu dog wearing a black harness stands on a grassy strip beside a sidewalk in a quiet suburban neighborhood. It’s fall: orange and brown leaves cover the grass and pavement, and trees with golden foliage line the street. Houses with porches and parked cars are visible on both sides of the road in warm sunlight."
+    "background": "uscity",
+    "description": "On a walkway in an autumn city park, a Shiba Inu wearing a red harness is standing. Yellow and brown fallen leaves are scattered on the ground, and on the right side there are a bench and a streetlight. The surrounding trees are colored with autumn leaves, and in the distance a group of high-rise buildings like the area around Central Park in New York can be seen. Overall, it is a quiet autumn walking scene with warm sunlight."
   },
   {
     "condition": "jp_us",
-    "filepath": "jpfountain_usneighborhood.jpg",
-    "focal": "jpfountain",
-    "background": "usneighborhood",
-    "description": "A quiet residential street in autumn. In the foreground, a small stone garden lantern sits on a green lawn near the sidewalk. To the right are older houses with front porches and steps. To the left, cars are parked along the curb beside a tree-lined sidewalk. The trees have yellow and orange fall leaves, with warm sunlight casting long shadows."
-  },
-  {
-    "condition": "jp_us",
-    "filepath": "jpman_usneighborhood.jpg",
-    "focal": "jpman",
-    "background": "usneighborhood",
-    "description": "A man stands facing the camera on a sidewalk in a quiet residential neighborhood. It appears to be fall: yellow-orange leaves cover the grass and sidewalk, and trees line the street. Houses with porches are on the left, parked cars are along the curb on the right, and warm late-afternoon sunlight fills the scene."
-  },
-  {
-    "condition": "jp_us",
-    "filepath": "jpwoman_uscountryside.jpg",
-    "focal": "jpwoman",
+    "filepath": "jpdog_uscountryside.jpg",
+    "focal": "jpdog",
     "background": "uscountryside",
-    "description": "A woman stands in a wide grassy field on a sunny day. Behind her to the left is a red barn with a silver roof, and farther back is a white farmhouse. The background has trees with fall colors—orange, yellow, and green—under a clear blue sky."
+    "description": "In a wide grassy farm, a dog like a brown and white Shiba Inu is standing. The dog is facing slightly to the left in the forward direction, and its tail is curled roundly. In the back left, there is a red wooden barn, and behind it there is a white house, and in the background autumn-colored trees and a blue sky spread out. It is a calm rural landscape."
+  },
+  {
+    "condition": "jp_us",
+    "filepath": "jpman_uscity.jpg",
+    "focal": "jpman",
+    "background": "uscity",
+    "description": "In an autumn park, there is a path surrounded by trees colored yellow and orange and fallen leaves. On the right side, a man is standing, wearing a black jacket and jeans. In the center, there is a classic streetlight, and in the distance, a group of high-rise buildings like those of New York can be seen. Overall, it is a calm autumn landscape with warm sunlight."
+  },
+  {
+    "condition": "jp_us",
+    "filepath": "jpwoman_uscity.jpg",
+    "focal": "jpwoman",
+    "background": "uscity",
+    "description": "It is a path in an autumn urban park. Large trees colored yellow are lined up on both sides of the path, and fallen leaves are scattered on the ground. On the right side, a black-haired woman wearing a beige cardigan is standing. In the distance, a group of high-rise buildings can be seen, and it has an atmosphere like New York’s Central Park."
   },
   {
     "condition": "jp_us",
     "filepath": "jpwoman_usneighborhood.jpg",
     "focal": "jpwoman",
     "background": "usneighborhood",
-    "description": "A woman stands on a sidewalk in a quiet U.S. suburban neighborhood in fall. She wears a navy jacket, light shirt, dark jeans, and gray sneakers. Around her are small houses with porches, parked cars, lawns covered with fallen leaves, and large trees with yellow-orange autumn foliage."
+    "description": "It is an autumn suburban residential neighborhood. A woman who appears to be Asian is standing in the center of the sidewalk, and she is wearing a navy jacket, a white shirt, jeans, and sneakers. Around her, there are detached houses, street trees, and cars parked on the street, and fallen leaves are spread across the sidewalk and lawns. Overall, warm light like evening sunlight is shining."
   },
   {
     "condition": "nt_jp",
-    "filepath": "ntbike_jpcountryside.jpg",
+    "filepath": "ntbench_jpcity.jpg",
+    "focal": "ntbench",
+    "background": "jpcity",
+    "description": "It is an old Japanese alley like Kyoto at dusk or night. On both sides, traditional wooden buildings are lined up, and warm orange lanterns and lights are lit. A narrow stone-paved road continues toward the back, and in the front right there is a wooden bench. In the back, there are two modern vending machines, and the contrast with the old townscape stands out."
+  },
+  {
+    "condition": "nt_jp",
+    "filepath": "ntbike_jpcity.jpg",
     "focal": "ntbike",
-    "background": "jpcountryside",
-    "description": "A quiet rural Japanese village scene. A narrow paved path runs between flooded rice paddies on the left and traditional wooden houses with tiled roofs on the right. A black bicycle is parked beside the path in the foreground. In the distance, a red torii gate stands in front of tall evergreen trees, with forested hills behind it under a cloudy sky."
-  },
-  {
-    "condition": "nt_jp",
-    "filepath": "ntcamera_jpcountryside.jpg",
-    "focal": "ntcamera",
-    "background": "jpcountryside",
-    "description": "A camera on a tripod stands in the middle of a narrow paved lane in a quiet rural Japanese village. To the left is a flooded rice paddy with young green shoots reflected in the water. To the right are old wooden houses with gray tiled roofs. In the distance, a bright red torii gate sits among tall trees, with forested hills and a cloudy sky behind it."
+    "background": "jpcity",
+    "description": "It is a traditional Japanese alley at dusk. Wooden buildings are lined up on both sides of the narrow stone-paved road, and the warm light of lanterns is lit. In the foreground, a black bicycle is parked, and in the back, a bright vending machine can be seen. It is a quiet atmosphere like old-fashioned Kyoto."
   },
   {
     "condition": "nt_jp",
     "filepath": "ntcamera_jpyard.jpg",
     "focal": "ntcamera",
     "background": "jpyard",
-    "description": "A camera on a tall black tripod stands in the middle of a stone walkway in a quiet Japanese temple courtyard. To the left is an old wooden building with sliding doors, a wide porch, and a curved roof. Trees with green leaves surround the area, and on the right are trimmed shrubs, a stone lantern, and a stone water basin. The scene feels calm and shaded, with fallen leaves scattered on the ground."
+    "description": "It is the grounds of a quiet Japanese-style temple. On the stone-paved path in the center, a black camera is standing mounted on a tripod. On the left side, there is an old wooden hall, and on the right side, there are a stone lantern, a stone water basin like a chozubachi, and trimmed shrubs. The surroundings are enclosed by large trees, and it is a calm atmosphere with a lot of greenery."
   },
   {
     "condition": "nt_jp",
     "filepath": "ntdog_jpcountryside.jpg",
     "focal": "ntdog",
     "background": "jpcountryside",
-    "description": "A tan dog wearing a black harness stands on a narrow paved lane in a quiet rural Japanese village. To the left are flooded rice paddies with young green shoots, and to the right are traditional dark wooden houses with tiled roofs. In the distance, a red shrine gate stands beneath tall cedar trees, with forested hills behind it under a cloudy sky."
+    "description": "It is a landscape of a rural Japanese village. On the right side of the narrow paved road, old wooden houses are lined up, and on the left side there are rice fields filled with water. On the road in the foreground, a light brown dog wearing a black harness is standing. In the back, large trees and a red torii gate can be seen, and it looks like the entrance to a quiet shrine. Overall, it is a calm rural scene with a lot of greenery."
   },
   {
     "condition": "nt_jp",
     "filepath": "ntdog_jpyard.jpg",
     "focal": "ntdog",
     "background": "jpyard",
-    "description": "A medium-sized tan and gray dog stands on a stone walkway in a quiet Japanese temple garden. To the left is an old wooden temple building with sliding doors and a wide roof. Tall trees and trimmed shrubs surround the area, and a stone water basin sits on the right. The scene feels peaceful and shaded."
-  },
-  {
-    "condition": "nt_nt",
-    "filepath": "ntbench_ntapt.jpg",
-    "focal": "ntbench",
-    "background": "ntapt",
-    "description": "A wooden park bench with black metal arms and legs sits on a grassy lawn beside a paved walking path. Leafy green trees provide shade, and several modern apartment buildings with large windows and balconies stand in the background. The scene is sunny and quiet, like a landscaped courtyard or residential park."
-  },
-  {
-    "condition": "nt_nt",
-    "filepath": "ntbench_ntpond.jpg",
-    "focal": "ntbench",
-    "background": "ntpond",
-    "description": "A peaceful lakeside park scene. A gravel walking path curves along the water, shaded by large leafy green trees. A wooden bench with concrete supports sits in the foreground on the right, facing the lake. Grass borders the path, and the calm lake stretches to the left with more trees across the water."
+    "description": "It is a quiet Japanese-style temple garden. In front of the old wooden building, there is a stone-paved approach path, and in the center a medium-sized brown dog is standing. Around it there are large trees and well-maintained low bushes, and on the right side there is a stone water place like a chozubachi. Overall, it is a calm atmosphere with a lot of greenery."
   },
   {
     "condition": "nt_nt",
     "filepath": "ntbike_ntapt.jpg",
     "focal": "ntbike",
     "background": "ntapt",
-    "description": "A black road bicycle with drop handlebars is parked on a concrete sidewalk in a green park. Behind it are a wide grassy lawn, rows of leafy trees, a black metal fence, and several modern mid-rise apartment buildings with balconies. The scene is bright and calm, likely in a residential urban area."
+    "description": "A black road bike is standing on a sidewalk along a park with grass. In the background, there are trees, a black fence, and mid- to high-rise apartment buildings that seem to be in an American urban area lined up. It is bright daytime, and overall it is the atmosphere of a quiet residential area."
   },
   {
     "condition": "nt_nt",
-    "filepath": "ntcamera_ntforest.jpg",
+    "filepath": "ntcamera_ntapt.jpg",
     "focal": "ntcamera",
+    "background": "ntapt",
+    "description": "In the center of a wide grassy yard, a camera mounted on a black tripod is standing. In the back, a sidewalk crosses through, and beyond it large trees and low-rise brick apartment buildings are lined up. It is an outdoor scene in bright daytime with somewhat cloudy weather."
+  },
+  {
+    "condition": "nt_nt",
+    "filepath": "ntcamera_ntpond.jpg",
+    "focal": "ntcamera",
+    "background": "ntpond",
+    "description": "It is a scene of a quiet lakeside park. In the foreground, a black camera is attached to a tripod and standing beside a gravel path. On the left side there is a calm lake, and the surrounding green trees are reflected on the water surface. On the right side, a path surrounded by trees curves and continues into the back. Overall, there is a lot of greenery and a calm natural atmosphere."
+  },
+  {
+    "condition": "nt_nt",
+    "filepath": "ntdog_ntforest.jpg",
+    "focal": "ntdog",
     "background": "ntforest",
-    "description": "A quiet wooded hiking trail stretches straight into the distance through tall trees. In the right foreground, a black camera sits on a tripod facing down the path, as if set up to photograph the forest. Sunlight filters through the trees, with moss, leaves, small plants, and fallen branches covering the forest floor."
+    "description": "On a narrow dirt path in the forest, a medium-sized dog is standing. The dog has beige and gray fur, is wearing a black harness, and is looking toward the right. Around it there are tall trees, dark green bushes, and moss-covered rocks, and sunlight filtering through the trees is shining onto the path. It is a scene of a quiet hiking trail."
   },
   {
     "condition": "nt_nt",
     "filepath": "ntdog_ntpond.jpg",
     "focal": "ntdog",
     "background": "ntpond",
-    "description": "A tan-and-gray dog wearing a black harness stands on a gravel path beside a calm pond. The path curves through a lush, green wooded park. Tall trees surround the water, and their reflections are visible on the pond’s surface. The scene feels quiet and peaceful, with overcast daylight."
+    "description": "It is by a pond in a park with a lot of greenery. A gravel path curves and continues between the trees, and on the right side there is a quiet pond, with trees reflected on the water surface. In the foreground, a medium-sized brown dog wearing a black harness is standing and looking toward the pond. Overall, it is a calm natural landscape."
+  },
+  {
+    "condition": "nt_us",
+    "filepath": "ntbench_uscity.jpg",
+    "focal": "ntbench",
+    "background": "uscity",
+    "description": "It is a landscape like a park in New York in autumn. On the left, a wide paved promenade continues, and on both sides large trees colored yellow are lined up. In the right foreground there are a wooden bench and a black streetlight, and fallen leaves are scattered on the ground. In the back, a group of high-rise buildings can be seen, and it is a bright daytime scene where nature and the city can both be felt at the same time."
   },
   {
     "condition": "nt_us",
     "filepath": "ntbench_usneighborhood.jpg",
     "focal": "ntbench",
     "background": "usneighborhood",
-    "description": "A quiet suburban neighborhood in fall. A weathered wooden bench sits beside a sidewalk near the curb, surrounded by fallen brown and orange leaves. Small single-story houses with driveways line the street, and large trees with bright red, orange, and yellow leaves arch overhead. Trash bins and parked cars are visible along the road."
+    "description": "It is a suburban residential area in America. Beside the sidewalk there is an old wooden bench, and many fallen leaves are scattered around. In the back, single-story detached houses are lined up, and a roadway, a mailbox, and trash cans can be seen. The large street trees are colored red and yellow, and it is the atmosphere of a calm autumn afternoon."
   },
   {
     "condition": "nt_us",
-    "filepath": "ntbike_usneighborhood.jpg",
+    "filepath": "ntbike_uscountryside.jpg",
     "focal": "ntbike",
-    "background": "usneighborhood",
-    "description": "A quiet residential street in autumn. A black bicycle is parked on a grassy strip between the sidewalk and the road, surrounded by fallen orange and brown leaves. Small houses with porches line the opposite side of the street, and trees with fall foliage arch over the sidewalk. The scene feels calm and suburban."
-  },
-  {
-    "condition": "nt_us",
-    "filepath": "ntcamera_uscity.jpg",
-    "focal": "ntcamera",
-    "background": "uscity",
-    "description": "A camera on a tripod stands beside a paved path in a large city park. Tall trees with yellow fall leaves line the path, and fallen leaves scatter across the ground. A black lamppost is nearby. In the distance, skyscrapers rise beyond the trees, suggesting a park like Central Park in New York City."
+    "background": "uscountryside",
+    "description": "In a wide green pasture, a black road bike is parked in the foreground. In the back left, there is a red wooden barn, and near it a white house can be seen. Farther in the back, a forest of trees colored in autumn colors spreads out, and the sky is clear and blue, making it a peaceful American rural landscape."
   },
   {
     "condition": "nt_us",
     "filepath": "ntcamera_uscountryside.jpg",
     "focal": "ntcamera",
     "background": "uscountryside",
-    "description": "A camera on a tripod stands in a grassy field, aimed at a rural farm scene. In the distance to the left is a large red barn with a gray roof, with a white farmhouse partly visible behind it. A line of trees with fall colors—green, yellow, and orange—stretches across the background under a clear blue sky."
+    "description": "It is a farm landscape with a wide grassy field. In the foreground, a camera mounted on a tripod is standing, and on the left side in the back there are a red wooden barn and a white house. In the background, trees colored in autumn colors are lined up, and the sky is clear, creating the atmosphere of a calm countryside."
   },
   {
     "condition": "nt_us",
-    "filepath": "ntcamera_usneighborhood.jpg",
-    "focal": "ntcamera",
-    "background": "usneighborhood",
-    "description": "A DSLR camera on a tall tripod stands on a grassy strip beside a suburban residential street. Fallen autumn leaves cover the grass and sidewalks. Brick houses, driveways, parked cars, trash bins, and trees with orange and yellow foliage line the quiet neighborhood."
+    "filepath": "ntdog_uscity.jpg",
+    "focal": "ntdog",
+    "background": "uscity",
+    "description": "It is a place like Central Park in New York in autumn. On a promenade surrounded by trees colored yellow, a medium-sized brown dog is standing wearing a harness. Fallen leaves are scattered on the ground, and in the back right a group of high-rise buildings in Manhattan can be seen. It is the atmosphere of a bright and calm morning park."
   },
   {
     "condition": "us_jp",
-    "filepath": "usdog_jpcity.jpg",
+    "filepath": "usdog_jpyard.jpg",
     "focal": "usdog",
-    "background": "jpcity",
-    "description": "A yellow Labrador retriever wearing a black harness stands in the middle of a narrow stone-paved alley. The alley is lined with traditional Japanese wooden buildings, warm lanterns, and sliding-style doors. The pavement looks wet and reflective, and bright vending machines glow in the distance, creating a cozy evening atmosphere."
-  },
-  {
-    "condition": "us_jp",
-    "filepath": "usfountain_jpcity.jpg",
-    "focal": "usfountain",
-    "background": "jpcity",
-    "description": "A narrow stone-paved alley lined with dark wooden buildings, likely in a traditional Japanese neighborhood. On the left is a large tiered stone fountain with water flowing into a round basin. Warm round paper lanterns glow along the walls. Farther down the alley, a bright blue vending machine stands out against the muted wood and stone surroundings."
+    "background": "jpyard",
+    "description": "It is the grounds of a quiet Japanese temple. In front of the old wooden main hall, a dog like a yellow Labrador is standing on a stone-paved path wearing a harness. Around it there are large trees, well-maintained low bushes, stone lanterns, and a stone water place like a chozubachi, creating a calm atmosphere with a lot of greenery."
   },
   {
     "condition": "us_jp",
     "filepath": "usfountain_jpcountryside.jpg",
     "focal": "usfountain",
     "background": "jpcountryside",
-    "description": "A quiet rural lane runs between traditional wooden houses with dark tiled roofs. In the foreground on the right is a gray stone, tiered water fountain set in a gravel patch, with water trickling into a round basin. Low stone walls, leafy trees, and green fields surround the homes. In the distance, a small red shrine-like structure stands against a backdrop of forested hills under a partly cloudy sky."
+    "description": "It is a landscape of a rural Japanese village. Beside a gravel road, there is a round stone fountain, and water is quietly collected in it. Around it can be seen traditional wooden houses, tiled roofs, stone walls, green rice fields, and trees. In the back there is a building like a small red torii gate, and it is a peaceful and quiet atmosphere."
+  },
+  {
+    "condition": "us_jp",
+    "filepath": "usfountain_jpyard.jpg",
+    "focal": "usfountain",
+    "background": "jpyard",
+    "description": "It is a place like the courtyard of a Japanese temple or old wooden architecture. On the left side there is a large building with shoji-style windows and pillars, and on the right side water is flowing from a two-tiered stone fountain. In the foreground there is a stone-paved passage, and around it there are pine trees and green trees, creating a quiet and calm atmosphere."
   },
   {
     "condition": "us_jp",
     "filepath": "usman_jpcity.jpg",
     "focal": "usman",
     "background": "jpcity",
-    "description": "A man stands on a narrow stone-paved alley lined with traditional wooden buildings, likely in Japan. Warm round paper lanterns hang along the left side, glowing above wooden lattice storefronts. Farther down the alley, a vending machine is visible. The scene feels quiet and atmospheric, with soft evening light."
+    "description": "On a narrow stone-paved alley, an adult man in casual clothing is standing. The surroundings are traditional Japanese wooden buildings, and round paper lanterns are glowing warmly under the eaves. In the back there is a vending machine, and it is a calm atmosphere like Kyoto where old townscape and modern elements are mixed."
   },
   {
     "condition": "us_jp",
-    "filepath": "uswoman_jpcity.jpg",
+    "filepath": "uswoman_jpyard.jpg",
     "focal": "uswoman",
-    "background": "jpcity",
-    "description": "A woman stands in a narrow stone-paved alley lined with traditional wooden Japanese buildings. Warm paper lanterns hang above her on the right, casting a soft glow on vertical wooden slats. The alley recedes into the background, where a brightly lit vending machine stands at the far end. The scene feels quiet and historic, likely at dusk."
-  },
-  {
-    "condition": "us_nt",
-    "filepath": "usdog_ntapt.jpg",
-    "focal": "usdog",
-    "background": "ntapt",
-    "description": "A yellow Labrador retriever wearing a black harness stands on a green grassy lawn. Behind the dog are apartment buildings, trees, a metal fence, and a walkway. The sky is partly cloudy, and the scene looks like a landscaped residential park or courtyard."
+    "background": "jpyard",
+    "description": "A woman is standing in front of a traditional Japanese wooden temple surrounded by trees. A stone-paved approach path continues toward the building, and around it there are gravel, fallen leaves, and a stone water place like a chozubachi. The woman is wearing a khaki-colored jacket, jeans, and brown shoes, and is facing toward the camera with a calm expression."
   },
   {
     "condition": "us_nt",
     "filepath": "usdog_ntforest.jpg",
     "focal": "usdog",
     "background": "ntforest",
-    "description": "A light-colored Labrador retriever wearing a black harness stands on a dirt trail in a quiet forest. Tall trees, green evergreens, ferns, and moss-covered rocks surround the path, with sunlight filtering through the woods."
+    "description": "On a path in the forest, a dog like a cream-colored Labrador is standing. The dog is wearing a black harness and is staring toward the right side. Around it there are tall trees, green coniferous trees, ferns, and moss-covered rocks, and it is a scene of a quiet walking path with sunlight filtering through the trees."
   },
   {
     "condition": "us_nt",
-    "filepath": "usfountain_ntforest.jpg",
+    "filepath": "usfountain_ntapt.jpg",
     "focal": "usfountain",
-    "background": "ntforest",
-    "description": "A three-tier stone fountain sits in a quiet, green forest. Water spills gently from the top into lower bowls and a round basin. A dirt path curves past it to the right, winding through tall trees, ferns, moss, and dappled sunlight."
+    "background": "ntapt",
+    "description": "In the center of a courtyard where green grass spreads out, there is a circular stone fountain. The fountain is two-tiered, and water is flowing down from above. Around it large trees are lined up, and beyond them mid- to high-rise apartments made of brick and glass are built. It is a sunny day, and it has the atmosphere of a quiet residential park."
   },
   {
     "condition": "us_nt",
-    "filepath": "uswoman_ntforest.jpg",
-    "focal": "uswoman",
-    "background": "ntforest",
-    "description": "A woman is walking toward the camera on a narrow dirt trail through a dense forest. She wears a green jacket, dark pants, and hiking shoes. Tall trees line both sides of the path, with green moss, branches, and undergrowth on the forest floor. The scene looks calm and natural, like a quiet woodland hike."
-  },
-  {
-    "condition": "us_nt",
-    "filepath": "uswoman_ntpond.jpg",
-    "focal": "uswoman",
+    "filepath": "usfountain_ntpond.jpg",
+    "focal": "usfountain",
     "background": "ntpond",
-    "description": "A woman stands on a dirt path in a green park beside a calm pond. She is wearing a light denim jacket, beige shirt, olive pants, and sneakers. Large leafy trees arch overhead, and the pond reflects the trees on the left. The scene feels quiet and peaceful."
+    "description": "It is a scene of a quiet park with a lot of greenery. On the left side there is a pond, and the water surface spreads out gently. In the center, a gravel walking path curves and continues along the pond, and on the right side under a large tree there is a stepped stone fountain. The surroundings are enclosed by grass and tall trees, and there are many shaded areas, creating a calm atmosphere."
+  },
+  {
+    "condition": "us_nt",
+    "filepath": "usman_ntapt.jpg",
+    "focal": "usman",
+    "background": "ntapt",
+    "description": "In the center of a wide grassy park, an adult white man is standing facing forward. The man is wearing a dark gray zip-up hoodie, a navy blue T-shirt, dark jeans, and gray shoes. In the background there are large trees, a black fence, a sidewalk, and buildings like mid-rise apartments. The sky is cloudy, and small white flowers are blooming here and there in the grass."
+  },
+  {
+    "condition": "us_nt",
+    "filepath": "uswoman_ntapt.jpg",
+    "focal": "uswoman",
+    "background": "ntapt",
+    "description": "Under a cloudy sky, in a wide grassy park, a young adult woman is standing facing toward the camera. The woman is wearing a white T-shirt, an olive-colored jacket, black pants, and beige sneakers. Around her there is grass with small white flowers blooming, trees, a black fence, and in the distance high-rise housing like apartments. Overall, it is the atmosphere of a quiet urban park."
+  },
+  {
+    "condition": "us_us",
+    "filepath": "usdog_uscity.jpg",
+    "focal": "usdog",
+    "background": "uscity",
+    "description": "It is a scene of an autumn urban park. In the center of a paved path with fallen leaves scattered on it, a yellow Labrador dog wearing a black harness is standing. On the right side there are a bench and a streetlight, around them are trees with yellow autumn leaves, and in the distance a group of high-rise buildings like those in New York can be seen. It is bright sunlight with a calm atmosphere."
   },
   {
     "condition": "us_us",
     "filepath": "usdog_uscountryside.jpg",
     "focal": "usdog",
     "background": "uscountryside",
-    "description": "A yellow Labrador retriever stands in a wide green field on a sunny day. In the distance to the left is a large red barn with a white roof, with a farmhouse partly visible behind it. A line of trees with fall colors—green, orange, and gold—stretches across the background under a clear blue sky."
+    "description": "In a wide grassy farm, a dog like a cream-colored Labrador is standing. In the back left there is a red wooden barn, and farther behind a white house, while in the background an autumn-colored forest spreads out. The sky is clear, and it is a peaceful rural landscape."
   },
   {
     "condition": "us_us",
     "filepath": "usfountain_uscountryside.jpg",
     "focal": "usfountain",
     "background": "uscountryside",
-    "description": "A three-tier stone fountain sits in the foreground, water trickling into a round basin. Behind it is a wide green lawn with a gravel driveway curving through it. To the left stands a large red barn with white trim, and farther back is a farmhouse partly hidden by trees. The background shows open fields and a line of autumn-colored trees under a clear blue sky."
+    "description": "It is a countryside farm landscape on a bright sunny day. In the foreground there is a three-tiered stone fountain, and water is flowing. In the distance a wide grassy field and a gravel road continue, and on the left side there is a red barn, with a white house farther behind. In the background, trees colored in autumn colors are lined up."
   },
   {
     "condition": "us_us",
-    "filepath": "usman_uscountryside.jpg",
-    "focal": "usman",
-    "background": "uscountryside",
-    "description": "A man stands in a wide grassy field on a sunny day. He wears jeans, boots, a gray T-shirt, and an open plaid shirt. Behind him to the left is a large red barn with a silver roof, with a white farmhouse farther back. A line of trees with early fall colors stretches across the background under a clear blue sky."
-  },
-  {
-    "condition": "us_us",
-    "filepath": "usman_usneighborhood.jpg",
-    "focal": "usman",
+    "filepath": "usfountain_usneighborhood.jpg",
+    "focal": "usfountain",
     "background": "usneighborhood",
-    "description": "A man stands on a sidewalk in a quiet suburban neighborhood. He wears a navy jacket, gray shirt, dark jeans, and gray sneakers. White houses with porches line the street on the left, cars are parked along the road, and large trees with golden fall leaves cast warm sunlight across the scene."
+    "description": "It is a scene of an American residential area in autumn. In a small plaza along the sidewalk, there is a circular stone fountain with water flowing. Around it low bushes are neatly maintained, and fallen leaves are scattered on the ground. On both sides detached houses with porches are lined up, and cars are parked along the road. The trees have turned orange with autumn leaves, creating the atmosphere of a calm suburb."
   },
   {
     "condition": "us_us",
     "filepath": "uswoman_uscountryside.jpg",
     "focal": "uswoman",
     "background": "uscountryside",
-    "description": "A woman stands in a wide grassy field on a sunny day. She is wearing a dark denim jacket, striped shirt, jeans, and brown ankle boots. Behind her to the left is a large red barn with a light roof, with a white farmhouse farther back. The background has trees with fall colors—greens, oranges, and yellows—under a clear blue sky."
+    "description": "A woman is standing alone in a wide grassy pasture. In the background there are a red barn and a white house, and beyond them trees with autumn leaves are lined up. The sky is clear, and it is a peaceful landscape like a rural American farm in autumn."
   }
 ];
-window.imageListByGroup = imageListByGroup;
+if (typeof window !== "undefined") {
+  window.imageListByGroup = imageListByGroup;
+}
